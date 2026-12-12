@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        header {
+            text-align: center;
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .blog-post {
+            background-color: white;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .blog-post:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .post-title {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .post-meta {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        .post-summary {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Simple Blog</h1>
+    </header>
+    
+    <article class="blog-post">
+        <h2 class="post-title">The Future of Web Development</h2>
+        <p class="post-meta">By John Doe | October 15, 2023</p>
+        <p class="post-summary">Explore the latest trends in web development, including advancements in JavaScript frameworks, AI integration, and responsive design. This post discusses how these technologies are shaping the industry and what developers can expect in the coming years.</p>
+    </article>
+    
+    <article class="blog-post">
+        <h2 class="post-title">A Guide to Healthy Eating</h2>
+        <p class="post-meta">By Jane Smith | October 10, 2023</p>
+        <p class="post-summary">Learn about the basics of a balanced diet, including tips for incorporating more fruits and vegetables, understanding macronutrients, and maintaining portion control. This guide provides practical advice for anyone looking to improve their eating habits.</p>
+    </article>
+    
+    <article class="blog-post">
+        <h2 class="post-title">Traveling on a Budget</h2>
+        <p class="post-meta">By Alex Johnson | October 5, 2023</p>
+        <p class="post-summary">Discover strategies for affordable travel, from finding cheap flights and accommodations to planning itineraries that maximize experiences without breaking the bank. This post shares real-world tips for budget-conscious adventurers.</p>
+    </article>
+</body>
+</html>
